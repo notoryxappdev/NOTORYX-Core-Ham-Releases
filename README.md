@@ -19,7 +19,7 @@ Downloads for **NOTORYX Core Ham**: off-grid LoRa mesh messaging for licensed US
 
 **Test builds only.** The newest (Android and Mac) is always at the top of **[the releases page](../../releases)**. The app and the [NOTORYX Ham firmware](https://github.com/TheLogsAreScreaming/NOTORYX-Core-Ham-Firmware) pass automated tests and a mesh simulator, but haven't been tested on the air yet. Use them on a bench with dummy loads or minimum power, and read the warning in each release first.
 
-The newest app build is **[0.1.0 test 19](../../releases/tag/v0.1.0-test.19)**. It brings the new **BLACKOUT** look: a new app icon, and BLACKOUT (matte black and steel) as the default theme. Blaze, Tactical, Okabe-Ito and Night Ops are still in Settings → Theme. It hasn't been tried on radios yet. The newest firmware is [firmware test 4](../../releases/tag/v1.18.0-ham-test.4).
+The newest app build is **[0.1.0 test 25](../../releases/tag/v0.1.0-test.25)** (Android and Mac). Tests 20 to 25 added favourite contacts, reactions on messages, Android Auto, a last-hop label, quick-settings tile (NOTORYX Core Ham), timeline view, support bundle with call-sign redaction, login doctor, contacts-full warning, repeater clock sync and reliable repeater commands, hop count emoji on !ping replies, reachability label, Who Relays Me screen, relay attribution badge, starred-contact delete protection, Share my contact QR for onboarding, hop marker clustering on the path trace map, and an inline cancel button for messages stuck in retry state. The BLACKOUT look (test 19) brought the new app icon and BLACKOUT as the default theme. None of these builds has been tried on the air yet. The newest firmware is [firmware test 5](../../releases/tag/v1.18.0-ham-test.5) (54 of 77 board targets compiled; two boards excluded due to build errors).
 
 ## What it does
 
@@ -40,6 +40,16 @@ The newest app build is **[0.1.0 test 19](../../releases/tag/v0.1.0-test.19)**. 
   - Each nearby repeater listed once.
   - A live Traffic map that draws each packet's route as it's heard.
   - Stale-node marking and range rings on the map.
+  - Favourite contacts.
+  - Reactions on messages.
+  - Reachability label: a quick-glance indicator of whether a node can be reached.
+  - **Who Relays Me** screen: which repeaters are carrying your traffic.
+  - Relay attribution badge on received messages.
+  - Starred-contact delete protection.
+  - **Share my contact QR** to onboard another operator.
+  - Hop count emoji on !ping replies (🎯 for direct, 1–9 as keycap digits, 🔟 for ten, 🦘 for eleven or more).
+  - Clustered hop markers on the path trace map.
+  - Inline cancel button on messages stuck in retry state.
 
 The ham firmware doesn't talk to ordinary MeshCore radios: every radio in your mesh, repeaters included, needs it.
 
@@ -47,7 +57,7 @@ The ham firmware doesn't talk to ordinary MeshCore radios: every radio in your m
 
 Heltec V4 · Heltec T114 · RAK WisBlock / WisMesh (RAK4631) · RAK WisMesh 1W Booster (RAK3401 + 13302) · Seeed Studio SenseCAP T1000-E · UnitEng Station G2 · UnitEng Station G3
 
-**Compiled but never flashed** ([firmware test 4](../../releases/tag/v1.18.0-ham-test.4)): Heltec V3 · Heltec Wireless Stick Lite V3 · Seeed SenseCAP Solar Node · Seeed Wio Tracker L1 · Seeed Xiao nRF52 kit · Seeed Xiao S3 · LilyGO T-Beam (SX1262 or SX1276) · LilyGO T-Beam S3 · nRF52 Pro Micro DIY · LilyGO T-Echo · LilyGO T-LoRa V2.1-1.6 · LilyGO T3-S3 (SX1262 or SX1276) · LilyGO T-Deck · RAK WisMesh Tag. None has been run on its board, so they may not boot.
+**Compiled but never flashed** ([firmware test 5](../../releases/tag/v1.18.0-ham-test.5)): Heltec V3 · Heltec Wireless Stick Lite V3 · Seeed SenseCAP Solar Node · Seeed Wio Tracker L1 · Seeed Xiao nRF52 kit · Seeed Xiao S3 · LilyGO T-Beam (SX1262 or SX1276) · LilyGO T-Beam S3 · nRF52 Pro Micro DIY · LilyGO T-Echo · LilyGO T-LoRa V2.1-1.6 · LilyGO T3-S3 (SX1262 or SX1276) · LilyGO T-Deck · RAK WisMesh Tag. None has been run on its board, so they may not boot.
 
 Companion builds can be flashed from the browser with the **[web flasher](https://www.meshmayhem.org/hamwebflasher/)**. There's also a [download page](https://www.meshmayhem.org/ham/).
 
