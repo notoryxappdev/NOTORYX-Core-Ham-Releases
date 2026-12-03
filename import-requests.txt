@@ -1,0 +1,3 @@
+# Releases to import from the build staging repo: <tag> | <release name>
+# Adding a line here on main publishes that release (see .gitlab-ci.yml).
+v1.18.0-ham-test.2 | NOTORYX Ham firmware test 2
