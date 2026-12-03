@@ -17,9 +17,9 @@ Downloads for **NOTORYX Core Ham**: off-grid LoRa mesh messaging for licensed US
 
 ## Status
 
-**Test builds only.** The newest (Android and Mac) is always at the top of **[the releases page](../../releases)**. The app and the [NOTORYX Ham firmware](https://github.com/TheLogsAreScreaming/NOTORYX-Core-Ham-Firmware) pass automated tests and a mesh simulator, but haven't been tested on the air yet. Use them on a bench with dummy loads or minimum power, and read the warning in each release first.
+**Test builds only.** The newest (Android and Mac) is always at the top of **[the releases page](https://gitlab.com/notoryx1/notoryx-core-ham-releases/-/releases)**. The app and the NOTORYX Ham firmware pass automated tests and a mesh simulator, but haven't been tested on the air yet. Use them on a bench with dummy loads or minimum power, and read the warning in each release first.
 
-The newest app build is **[0.1.0 test 17](../../releases/tag/v0.1.0-test.17)** (19 November 2026). It fixes a possible hang on the Android start screen in test 16, shows an unknown age instead of thousands of days for nodes whose radio clock was never set, and keeps range-ring labels clear of the map's bars. It hasn't been tried on a phone or radios yet. The newest firmware is [firmware test 4](../../releases/tag/v1.18.0-ham-test.4).
+The newest app build is **[0.1.0 test 26](https://gitlab.com/notoryx1/notoryx-core-ham-releases/-/releases/v0.1.0-test.26)**. It adds an optional "Share network stats" switch, off by default, which counts amateur frames only and never sends call signs or anything on the air. The newest firmware is **[firmware test 5](https://gitlab.com/notoryx1/notoryx-core-ham-releases/-/releases/v1.18.0-ham-test.5)**, with builds for 77 boards in all.
 
 ## What it does
 
@@ -45,7 +45,7 @@ The ham firmware doesn't talk to ordinary MeshCore radios: every radio in your m
 
 Heltec V4 · Heltec T114 · RAK WisBlock / WisMesh (RAK4631) · RAK WisMesh 1W Booster (RAK3401 + 13302) · Seeed Studio SenseCAP T1000-E · UnitEng Station G2 · UnitEng Station G3
 
-**Compiled but never flashed** ([firmware test 4](../../releases/tag/v1.18.0-ham-test.4)): Heltec V3 · Heltec Wireless Stick Lite V3 · Seeed SenseCAP Solar Node · Seeed Wio Tracker L1 · Seeed Xiao nRF52 kit · Seeed Xiao S3 · LilyGO T-Beam (SX1262 or SX1276) · LilyGO T-Beam S3 · nRF52 Pro Micro DIY · LilyGO T-Echo · LilyGO T-LoRa V2.1-1.6 · LilyGO T3-S3 (SX1262 or SX1276) · LilyGO T-Deck · RAK WisMesh Tag. None has been run on its board, so they may not boot.
+**Compiled but never flashed:** 70 more boards in [firmware test 4](https://gitlab.com/notoryx1/notoryx-core-ham-releases/-/releases/v1.18.0-ham-test.4) and [firmware test 5](https://gitlab.com/notoryx1/notoryx-core-ham-releases/-/releases/v1.18.0-ham-test.5), from Heltec, LilyGO, Seeed, RAK, ThinkNode, ikoka and others. None has been run on its board, so they may not boot.
 
 Companion builds can be flashed from the browser with the **[web flasher](https://www.meshmayhem.org/hamwebflasher/)**. There's also a [download page](https://www.meshmayhem.org/ham/).
 
@@ -67,8 +67,6 @@ This repository also hosts the live files the app checks for updates:
 - `regional_presets.json`: coordinated radio settings by area (empty for now; ham-band entries only)
 - `channel_directory.json`: the public channel directory
 - `COORDINATION.md`: what to coordinate before transmitting
-
-Firmware source: [NOTORYX-Core-Ham-Firmware](https://github.com/TheLogsAreScreaming/NOTORYX-Core-Ham-Firmware).
 
 ## Problems or ideas
 
